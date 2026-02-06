@@ -1,0 +1,74 @@
+================================================================================
+MAHATMA EDUCATION SOCIETY'S PILLAI COLLEGE OF ARTS COMMERCE & SCIENCE (Autonomous)
+CA 2 PROJECT ON "Used Bikes Dataset Analysis"
+IN PARTIAL FULFILLMENT OF BACHELOR OF: INFORMATION TECHNOLOGY
+SEMESTER 4 - 2026-27
+================================================================================
+
+1. INTRODUCTION
+In today's digital era, large volumes of data are generated through online platforms, 
+including used bike marketplaces. Raw data collected from such sources is often 
+incomplete, inconsistent, and unstructured, making it unsuitable for direct analysis. 
+This project focuses on performing comprehensive data preprocessing and exploratory 
+data analysis on a Used Bikes dataset using Python.
+
+2. OBJECTIVES
+- To load and explore the Used Bikes dataset using Python
+- To perform Exploratory Data Analysis (EDA) using statistical measures
+- To clean the dataset by handling missing values, duplicates, and outliers
+- To apply data transformation techniques
+- To implement feature engineering methods
+- To visualize data using various plots
+- To convert raw data into machine-learning-ready format
+
+3. DATASET EXPLANATION
+The Used Bikes dataset contains information about second-hand bikes available for sale.
+It includes features such as bike brand, model, year of manufacture, price, kilometers
+driven, city, and other specifications. This dataset helps analyze pricing trends,
+popular bike models, and market demand patterns.
+
+4. DATA ANALYSIS AND DESCRIPTION
+The following 20 data analysis techniques were implemented:
+
+1) Handling missing values (mean, median, drop methods)
+2) Handling duplicate records
+3) Detecting & Handling Outliers using IQR method
+4) Handling inconsistent data
+5) Renaming the columns
+6) Data type conversion
+7) Scaling data using Min-Max Scaling
+8) Normalization
+9) Binning (Equal-width and Equal-frequency)
+10) Aggregation operations
+11) EDA: mean, median, mode calculation
+12) Visualizations: histogram, bar chart, box plot, scatter plot
+13) One Hot Encoding for categorical variables
+14) Dummy variable creation
+15) Label Encoding
+16) Feature Extraction
+17) Feature Scaling
+18) Dimensionality reduction using PCA
+19) Text data processing: lower casing
+20) Remove punctuation from text data
+
+5. CODE AND OUTPUT
+The complete Python implementation is available in bike_project.py file.
+All outputs including cleaned datasets and visualizations have been saved.
+
+6. CONCLUSION
+This project successfully demonstrated the complete data preprocessing pipeline.
+The Used Bikes dataset was transformed from raw data into a clean, structured format
+suitable for machine learning applications. All 20 data analysis techniques were
+implemented successfully.
+
+7. BIBLIOGRAPHY
+1. Wes McKinney, Python for Data Analysis, O'Reilly Media
+2. Jake VanderPlas, Python Data Science Handbook, O'Reilly Media
+3. Han, Kamber & Pei, Data Mining: Concepts and Techniques
+
+8. REFERENCES
+1. Pandas Documentation – https://pandas.pydata.org/docs/
+2. NumPy Documentation – https://numpy.org/doc/
+3. Matplotlib Documentation – https://matplotlib.org/stable/
+4. Scikit-learn Documentation – https://scikit-learn.org/stable/
+5. Kaggle Learn – https://www.kaggle.com/learn

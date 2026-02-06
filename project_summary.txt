@@ -1,0 +1,31 @@
+================================================================================
+DATA SCIENCE PROJECT SUMMARY - USED BIKES ANALYSIS
+================================================================================
+
+Original Dataset: Used_Bikes.csv
+Cleaned Dataset: cleaned_used_bikes.csv
+
+Dataset Statistics:
+  - Original shape: (32648, 8)
+  - Cleaned shape: (7324, 10)
+  - Duplicates removed: 25324
+  - Numeric columns: 4
+  - Categorical columns: 4
+
+Techniques Applied:
+1. Missing value handling [COMPLETED]
+2. Duplicate removal [COMPLETED]
+3. Outlier detection & treatment [COMPLETED]
+4. Data standardization [COMPLETED]
+5. Data transformation [COMPLETED]
+6. Feature engineering [COMPLETED]
+7. Dimensionality reduction [COMPLETED]
+8. Text processing [COMPLETED]
+
+Visualizations created in 'plots/' folder:
+  - barchart.png
+  - boxplot.png
+  - heatmap.png
+  - histogram.png
+  - pca_plot.png
+  - scatterplot.png
